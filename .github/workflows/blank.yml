@@ -1,0 +1,122 @@
+Android WinVM
+
+Sobre o projeto
+
+Android WinVM é um projeto de aplicativo Android criado com o objetivo de desenvolver uma interface para gerenciar uma máquina virtual capaz de executar o sistema operacional Windows em dispositivos Android.
+
+O projeto utiliza Kotlin como linguagem principal e Gradle para configurar a compilação do aplicativo.
+
+Objetivos
+
+- Criar uma interface simples e organizada.
+- Preparar uma estrutura para integração com um emulador.
+- Permitir futuras configurações de memória RAM.
+- Planejar a configuração de armazenamento virtual.
+- Preparar uma base para selecionar uma imagem ISO.
+- Facilitar a compilação do aplicativo Android.
+- Disponibilizar o código-fonte no GitHub.
+
+Tecnologias utilizadas
+
+- Kotlin
+- Android SDK
+- Gradle
+- Android Studio
+- GitHub
+- GitHub Actions
+
+Estrutura do projeto
+
+- "app/" — arquivos do aplicativo.
+- "MainActivity.kt" — tela principal.
+- "AndroidManifest.xml" — configurações do Android.
+- "build.gradle.kts" — configuração de compilação.
+- "settings.gradle.kts" — configuração dos módulos.
+- ".github/workflows/build.yml" — automação de build.
+- "README.md" — documentação do projeto.
+
+Requisitos
+
+Para compilar o aplicativo, recomenda-se utilizar:
+
+- Android Studio atualizado.
+- JDK compatível com a versão do Gradle.
+- Android SDK.
+- Conexão com a internet para baixar as dependências.
+
+Como instalar o projeto
+
+1. Baixe ou clone este repositório.
+2. Abra a pasta no Android Studio.
+3. Aguarde a sincronização do Gradle.
+4. Verifique se o SDK necessário está instalado.
+5. Execute a compilação do projeto.
+6. Instale o APK de teste em um dispositivo compatível.
+
+Como gerar o APK
+
+No Android Studio, abra o menu Build.
+
+Selecione a opção Build APK(s).
+
+Aguarde a conclusão da compilação.
+
+O arquivo de teste deverá aparecer em:
+
+"app/build/outputs/apk/debug/"
+
+Compilação pelo terminal
+
+Também é possível compilar utilizando o Gradle:
+
+"gradle assembleDebug"
+
+O projeto deve possuir as ferramentas e dependências necessárias para que a compilação seja concluída.
+
+GitHub Actions
+
+O projeto possui uma configuração inicial de automação para compilar o aplicativo.
+
+Após enviar o código ao GitHub, acesse a aba Actions.
+
+Acompanhe a execução do processo de compilação.
+
+Se a execução terminar corretamente, o APK poderá ser baixado nos artefatos da execução.
+
+Sobre a máquina virtual
+
+Esta versão contém apenas a interface inicial do aplicativo.
+
+Ela ainda não executa o Windows diretamente.
+
+Para isso, será necessário integrar um mecanismo de emulação compatível com Android.
+
+Também será necessário configurar os recursos da máquina virtual, como memória, armazenamento, teclado, mouse e vídeo.
+
+O desempenho dependerá do hardware e da compatibilidade do dispositivo.
+
+Segurança e licenciamento
+
+Utilize uma imagem de instalação do Windows obtida de uma fonte oficial e respeite os termos de licença aplicáveis.
+
+Não envie arquivos ISO, discos virtuais pessoais ou chaves privadas para o repositório público.
+
+Aviso
+
+Este projeto está em desenvolvimento e serve como ponto de partida para a criação de um aplicativo de virtualização.
+
+A compilação do aplicativo não significa que o emulador já esteja integrado.
+
+Contribuições
+
+Sugestões e melhorias são bem-vindas.
+
+Antes de enviar alterações, teste o código e descreva as mudanças realizadas.
+
+Licença
+
+Adicione uma licença ao projeto antes de permitir reutilização ou distribuição do código.
+
+Autor
+
+Projeto comunitário Android WinVM.
